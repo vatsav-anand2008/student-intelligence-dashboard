@@ -8,8 +8,7 @@ College students currently do have tools to manage their academics and mark dead
 
 ## How It Works
 
-A paragraph or a few bullets explaining what the software does at a
-high level. If you have a diagram, embed it here:
+This software has the capability to add courses and assignments from said courses, and organizes them automatically into an Eisenhower matrix based on the due date and importance(which the user sets). It also uses the planned start and finish date given by the user to calculate daily and weekly workload. Everything is built into a website using the Python library Streamlit, and is hosted by the Streamlit Community Cloud.
 
 ![System diagram](docs/diagram.png)
 
